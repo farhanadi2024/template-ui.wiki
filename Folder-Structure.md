@@ -1,5 +1,3 @@
-# Folder Structure
-
 This document outlines the folder structure for our frontend application. The structure is designed to ensure consistency, modularity, and scalability.
 
 ---
